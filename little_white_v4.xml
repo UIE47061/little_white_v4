@@ -27,23 +27,23 @@
     </default>
   </default>
   <asset>
-    <mesh name="base_link" file="../mesh/base_link.stl" />
-    <mesh name="FR_Hip_link" file="../mesh/FR_Hip_link.stl" />
-    <mesh name="FR_Thigh_link" file="../mesh/FR_Thigh_link.stl" />
-    <mesh name="FR_Calf_link" file="../mesh/FR_Calf_link.stl" />
-    <mesh name="FR_Foot_link" file="../mesh/FR_Foot_link.stl" />
-    <mesh name="FL_Hip_link" file="../mesh/FL_Hip_link.stl" />
-    <mesh name="FL_Thigh_link" file="../mesh/FL_Thigh_link.stl" />
-    <mesh name="FL_Calf_link" file="../mesh/FL_Calf_link.stl" />
-    <mesh name="FL_Foot_link" file="../mesh/FL_Foot_link.stl" />
-    <mesh name="RL_Hip_link" file="../mesh/RL_Hip_link.stl" />
-    <mesh name="RL_Thigh_link" file="../mesh/RL_Thigh_link.stl" />
-    <mesh name="RL_Calf_link" file="../mesh/RL_Calf_link.stl" />
-    <mesh name="RL_Foot_link" file="../mesh/RL_Foot_link.stl" />
-    <mesh name="RR_Hip_link" file="../mesh/RR_Hip_link.stl" />
-    <mesh name="RR_Thigh_link" file="../mesh/RR_Thigh_link.stl" />
-    <mesh name="RR_Calf_link" file="../mesh/RR_Calf_link.stl" />
-    <mesh name="RR_Foot_link" file="../mesh/RR_Foot_link.stl" />
+    <mesh name="base_link" file="mesh/base_link.stl" />
+    <mesh name="FR_Hip_link" file="mesh/FR_Hip_link.stl" />
+    <mesh name="FR_Thigh_link" file="mesh/FR_Thigh_link.stl" />
+    <mesh name="FR_Calf_link" file="mesh/FR_Calf_link.stl" />
+    <mesh name="FR_Foot_link" file="mesh/FR_Foot_link.stl" />
+    <mesh name="FL_Hip_link" file="mesh/FL_Hip_link.stl" />
+    <mesh name="FL_Thigh_link" file="mesh/FL_Thigh_link.stl" />
+    <mesh name="FL_Calf_link" file="mesh/FL_Calf_link.stl" />
+    <mesh name="FL_Foot_link" file="mesh/FL_Foot_link.stl" />
+    <mesh name="RL_Hip_link" file="mesh/RL_Hip_link.stl" />
+    <mesh name="RL_Thigh_link" file="mesh/RL_Thigh_link.stl" />
+    <mesh name="RL_Calf_link" file="mesh/RL_Calf_link.stl" />
+    <mesh name="RL_Foot_link" file="mesh/RL_Foot_link.stl" />
+    <mesh name="RR_Hip_link" file="mesh/RR_Hip_link.stl" />
+    <mesh name="RR_Thigh_link" file="mesh/RR_Thigh_link.stl" />
+    <mesh name="RR_Calf_link" file="mesh/RR_Calf_link.stl" />
+    <mesh name="RR_Foot_link" file="mesh/RR_Foot_link.stl" />
   </asset>
   <worldbody>
     <body name="base_link" pos="0 0 0.5">

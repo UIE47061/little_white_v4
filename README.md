@@ -1,6 +1,6 @@
 # Little White v4
 
-開啟 `scene/scene.xml` 可載入含平面的 MuJoCo 場景。`mjcf/little_white_v4.xml` 是浮動基座機器人，`urdf/little_white_v4.urdf` 與其共用 `mesh/` 的 17 個 STL。請一起保留四個資料夾。
+開啟 `scene.xml` 可載入含平面的 MuJoCo 場景。`little_white_v4.xml` 是浮動基座機器人，`urdf/little_white_v4.urdf` 與其共用 `mesh/` 的 17 個 STL。請保留根目錄的 XML，以及 mesh/ 和 urdf/ 資料夾。
 
 幾何依據 2026-12-07 的 little_white_v4_urdf.step。座標為 X 向前、Y 向左、Z 向上，距離單位為公尺。CAD 組裝姿勢為零位。髖部繞 X 軸轉動，大腿和小腿繞 Y 軸轉動；腳掌固定於小腿，腳掌 link 原點位於接觸球中心。
 
