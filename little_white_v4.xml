@@ -6,15 +6,15 @@
     <joint damping="0.02" armature="0.004" frictionloss="0.1" />
     <default class="hip">
       <joint axis="1 0 0" range="-1.047197551196598 1.047197551196598" />
-      <motor ctrlrange="-27 27" />
+      <motor ctrlrange="-10 10" />
     </default>
     <default class="thigh">
       <joint axis="0 1 0" range="-1.570796326794897 3.490658503988659" />
-      <motor ctrlrange="-27 27" />
+      <motor ctrlrange="-10 10" />
     </default>
     <default class="calf">
       <joint axis="0 1 0" range="-2.70526034059121 -0.785398163397448" />
-      <motor ctrlrange="-27 27" />
+      <motor ctrlrange="-10 10" />
     </default>
     <default class="visual">
       <geom contype="0" conaffinity="0" group="2" mass="0" />
